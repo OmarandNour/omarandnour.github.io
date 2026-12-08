@@ -28,7 +28,7 @@ a{color:#5A3440}a:hover{color:#3E2230}
 
 <div style="position: relative; width: 390px; height: var(--h); overflow: hidden; background: #FCEEF1; font-family: 'Cormorant Garamond', Georgia, serif; color: #5A3440">
 
-<div id="scroller" style="position: absolute; inset: 0; overflow-x: hidden; overflow-y: var(--scrollY, hidden); overscroll-behavior: contain; -webkit-overflow-scrolling: touch">
+<div id="scroller" style="position: absolute; inset: 0; overflow-x: hidden; overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch">
 <div style="position: relative; min-height: 1640px; padding: 0 0 40px">
 <div style="position: relative; width: 390px; height: 520px; overflow: hidden">
 <img src="IMG_8346.jpeg" alt="Omar and Nour" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 58%">
@@ -636,8 +636,7 @@ function fit(){
 function setOpen(o){
   opened=o;var st=stage.style;
   var sc=document.getElementById('scroller');
-  if(o){sc.scrollTop=0;}else if(sc.scrollTo){sc.scrollTo({top:0,behavior:'smooth'});}
-  st.setProperty('--scrollY',o?'auto':'hidden');
+  sc.scrollTop=0;
   st.setProperty('--leftT',o?'translateX(-130%)':'translateX(0)');
   st.setProperty('--rightT',o?'translateX(130%)':'translateX(0)');
   st.setProperty('--sealLT',o?'translateX(-340px)':'translateX(0)');
