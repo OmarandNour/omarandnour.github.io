@@ -3,35 +3,34 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Omar &amp; Nour are getting married</title>
-<meta name="description" content="Sunday, 3 January 2027 at 5:00 PM, Kayan’s Haven, Obour City. Open your invitation.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://omarandnour.github.io/">
-<meta property="og:title" content="Omar &amp; Nour are getting married">
-<meta property="og:description" content="Sunday, 3 January 2027 at 5:00 PM, Kayan’s Haven, Obour City. Open your invitation.">
-<meta property="og:image" content="https://omarandnour.github.io/savethedate.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://omarandnour.github.io/savethedate.jpg">
-<meta name="theme-color" content="#FCEEF1">
+<title>Omar &amp; Nour · Wedding Invitation</title>
+<meta property="og:title" content="Omar &amp; Nour · Wedding Invitation">
+<meta property="og:description" content="Sunday, 3 January 2027 · 5 PM · Kayan’s Haven, Obour City">
+<meta property="og:image" content="photo.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Imperial+Script&family=Great+Vibes&family=Parisienne&display=swap" rel="stylesheet">
 <style>
-html,body{margin:0;height:100%;background:#FCEEF1;overflow:hidden}
+html,body{margin:0;height:100%;overflow:hidden;background:#FCEEF1}
+body{height:100dvh}
+.door{transition:transform 1.6s cubic-bezier(.7,0,.2,1),opacity .4s ease,visibility 0s}
+.opened .door{opacity:0;visibility:hidden;transition:transform 1.6s cubic-bezier(.7,0,.2,1),opacity .4s ease 1.3s,visibility 0s linear 1.7s}
+.opened #doorL{transform:translateX(-130%)!important}
+.opened #doorR{transform:translateX(130%)!important}
+.opened #sealL{transform:translateX(-340px)!important;opacity:0!important}
+.opened #sealR{transform:translateX(340px)!important;opacity:0!important}
+.opened #tapHint{opacity:0!important}
+.opened #openBtn{pointer-events:none!important}
+.opened #scroller{overflow-y:auto!important}
 a{color:#5A3440}a:hover{color:#3E2230}
-#stage{position:absolute;left:50%;top:0;transform-origin:top center}
 </style>
 </head>
 <body>
-<div id="stage">
+<div id="stage" style="position: relative; width: 100%; max-width: 430px; height: 100%; margin: 0 auto; overflow: hidden; background: #FCEEF1; font-family: 'Cormorant Garamond', Georgia, serif; color: #5A3440">
 
-<div style="position: relative; width: 390px; height: var(--h); overflow: hidden; background: #FCEEF1; font-family: 'Cormorant Garamond', Georgia, serif; color: #5A3440">
-
-<div style="position: absolute; inset: 0; overflow-y: auto">
+<div id="scroller" style="position: absolute; inset: 0; overflow-x: hidden; overflow-y: hidden; overscroll-behavior: contain; -webkit-overflow-scrolling: touch">
 <div style="position: relative; min-height: 1640px; padding: 0 0 40px">
-<div style="position: relative; width: 390px; height: 520px; overflow: hidden">
-<img src="IMG_8346.jpeg" alt="Omar and Nour" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 58%">
+<div style="position: relative; width: 100%; height: 520px; overflow: hidden">
+<img src="photo.jpg" alt="Omar and Nour" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 58%">
 <div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(252,238,241,0) 55%, rgba(252,238,241,0.75) 85%, #FCEEF1 100%)"></div>
 </div>
 <svg width="390" height="170" viewBox="0 0 390 170" fill="none" stroke="#C98A94" aria-hidden="true" style="position: absolute; left: 0; top: 480px; opacity: 0.85">
@@ -175,35 +174,35 @@ Get Directions
 <div style="width: 100%; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr))">
 
 <div style="display: flex; flex-direction: column; align-items: center; gap: 2px">
-<p style="margin: 0; font-family: 'Cinzel', Georgia, serif; font-size: 30px; font-weight: 500; line-height: 1.1; font-variant-numeric: tabular-nums"><span id="cd-d">0</span></p>
+<p style="margin: 0; font-family: 'Cinzel', Georgia, serif; font-size: 30px; font-weight: 500; line-height: 1.1; font-variant-numeric: tabular-nums"><span id="cd0">--</span></p>
 <p style="margin: 0; font-family: 'Cinzel', Georgia, serif; font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; color: #8A5566">Days</p>
 </div>
 
 <div style="display: flex; flex-direction: column; align-items: center; gap: 2px">
-<p style="margin: 0; font-family: 'Cinzel', Georgia, serif; font-size: 30px; font-weight: 500; line-height: 1.1; font-variant-numeric: tabular-nums"><span id="cd-h">0</span></p>
+<p style="margin: 0; font-family: 'Cinzel', Georgia, serif; font-size: 30px; font-weight: 500; line-height: 1.1; font-variant-numeric: tabular-nums"><span id="cd1">--</span></p>
 <p style="margin: 0; font-family: 'Cinzel', Georgia, serif; font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; color: #8A5566">Hours</p>
 </div>
 
 <div style="display: flex; flex-direction: column; align-items: center; gap: 2px">
-<p style="margin: 0; font-family: 'Cinzel', Georgia, serif; font-size: 30px; font-weight: 500; line-height: 1.1; font-variant-numeric: tabular-nums"><span id="cd-m">0</span></p>
+<p style="margin: 0; font-family: 'Cinzel', Georgia, serif; font-size: 30px; font-weight: 500; line-height: 1.1; font-variant-numeric: tabular-nums"><span id="cd2">--</span></p>
 <p style="margin: 0; font-family: 'Cinzel', Georgia, serif; font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; color: #8A5566">Mins</p>
 </div>
 
 <div style="display: flex; flex-direction: column; align-items: center; gap: 2px">
-<p style="margin: 0; font-family: 'Cinzel', Georgia, serif; font-size: 30px; font-weight: 500; line-height: 1.1; font-variant-numeric: tabular-nums"><span id="cd-s">0</span></p>
+<p style="margin: 0; font-family: 'Cinzel', Georgia, serif; font-size: 30px; font-weight: 500; line-height: 1.1; font-variant-numeric: tabular-nums"><span id="cd3">--</span></p>
 <p style="margin: 0; font-family: 'Cinzel', Georgia, serif; font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; color: #8A5566">Secs</p>
 </div>
 
 </div>
 </div>
 
-<button type="button" onclick="setOpen(false)" style="min-height: 44px; padding: 0 18px; background: transparent; border: 0; font-family: 'Parisienne', cursive; font-size: 21px; color: #8A5566; cursor: pointer; text-decoration: underline">Close the Invitation</button>
+<button type="button" id="closeBtn" style="min-height: 44px; padding: 0 18px; background: transparent; border: 0; font-family: 'Parisienne', cursive; font-size: 21px; color: #8A5566; cursor: pointer; text-decoration: underline">Close the Invitation</button>
 
 </div>
 </div>
 </div>
 
-<div style="position: absolute; top: 0; left: 195px; width: 195px; height: 100%; background: #F9DEE5; transition: var(--doorTrans); opacity: var(--doorOpacity); visibility: var(--doorVis); transform: var(--rightT)">
+<div class="door" id="doorR" style="position: absolute; top: 0; left: 50%; width: 50%; height: 100%; overflow: hidden; background: #F9DEE5; transform: translateX(0)">
 <svg width="195" height="844" viewBox="0 0 195 844" fill="none" stroke="#C98A94" aria-hidden="true" style="position: absolute; left: 0; top: 0; opacity: 0.9">
 <path d="M195.0,300.0 Q181.4,296.7 167.9,293.0 Q155.4,286.6 142.9,280.4 Q130.4,274.2 118.1,267.4 Q105.0,262.6 91.8,257.7 Q79.1,252.0 67.2,244.5" stroke-width="1.30"></path>
 <path d="M0,0 Q2.9,-2.7 7.4,0 Q2.9,2.7 0,0 Z" transform="translate(181.4 296.7) rotate(-124)"></path>
@@ -396,7 +395,7 @@ Get Directions
 <path d="M0,0 Q4.4,-4.0 11.0,0 Q4.4,4.0 0,0 Z" transform="translate(121.3 178.5) rotate(154)"></path>
 </svg>
 </div>
-<div style="position: absolute; top: 0; left: 0; width: 200px; height: 100%; background: #FBE7ED; box-shadow: 6px 0 16px rgba(120,60,80,0.2); transition: var(--doorTrans); opacity: var(--doorOpacity); visibility: var(--doorVis); transform: var(--leftT)">
+<div class="door" id="doorL" style="position: absolute; top: 0; left: 0; width: calc(50% + 5px); height: 100%; overflow: hidden; background: #FBE7ED; box-shadow: 6px 0 16px rgba(120,60,80,0.2); transform: translateX(0)">
 <svg width="200" height="844" viewBox="0 0 200 844" fill="none" stroke="#C98A94" aria-hidden="true" style="position: absolute; left: 0; top: 0; opacity: 0.9">
 <path d="M0.0,90.0 Q13.2,85.2 25.3,78.3 Q38.0,72.3 49.1,63.8 Q60.3,55.4 71.0,46.4 Q79.5,35.3 88.1,24.2 Q93.9,11.5 99.3,-1.4 Q102.0,-15.2 101.8,-29.2 Q101.1,-43.2 102.7,-57.1 Q101.6,-71.1 98.7,-84.7" stroke-width="1.30"></path>
 <path d="M0,0 Q3.7,-3.4 9.3,0 Q3.7,3.4 0,0 Z" transform="translate(13.2 85.2) rotate(39)"></path>
@@ -583,7 +582,7 @@ Get Directions
 </svg>
 </div>
 
-<div aria-hidden="true" style="position: absolute; left: 115px; top: calc(50% - 86px); width: 170px; height: 170px; pointer-events: none; transition: transform 1.6s cubic-bezier(.7,0,.2,1), opacity 1.2s ease; opacity: var(--sealOpacity); transform: var(--sealLT)">
+<div aria-hidden="true" style="position: absolute; left: calc(50% - 85px); top: calc(50% - 86px); width: 170px; height: 170px; pointer-events: none; transition: transform 1.6s cubic-bezier(.7,0,.2,1), opacity 1.2s ease; opacity: 1; transform: translateX(0)" class="seal" id="sealL">
 <div style="position: absolute; inset: 0; clip-path: inset(-20px 50% -30px -20px); filter: drop-shadow(0 9px 12px rgba(120,50,70,0.38))">
 <svg width="170" height="170" viewBox="0 0 170 170" aria-hidden="true" style="position: absolute; left: 0; top: 0">
 <defs>
@@ -600,7 +599,7 @@ Get Directions
 <span style="position: absolute; left: 28px; top: 26px; width: 114px; height: 114px; border-radius: 50%; overflow: hidden; display: flex; align-items: center; justify-content: center; font-family: 'Imperial Script', cursive; color: #7A3448; text-shadow: 0 1.2px 0 rgba(255,228,236,0.7), 0 -1px 1px rgba(90,30,50,0.55)"><span style="font-size: 72px; line-height: 1; margin-top: -14px">O</span><span style="font-size: 72px; line-height: 1; margin-left: -18px; margin-top: 20px">N</span></span>
 </div>
 </div>
-<div aria-hidden="true" style="position: absolute; left: 115px; top: calc(50% - 86px); width: 170px; height: 170px; pointer-events: none; transition: transform 1.6s cubic-bezier(.7,0,.2,1), opacity 1.2s ease; opacity: var(--sealOpacity); transform: var(--sealRT)">
+<div aria-hidden="true" style="position: absolute; left: calc(50% - 85px); top: calc(50% - 86px); width: 170px; height: 170px; pointer-events: none; transition: transform 1.6s cubic-bezier(.7,0,.2,1), opacity 1.2s ease; opacity: 1; transform: translateX(0)" class="seal" id="sealR">
 <div style="position: absolute; inset: 0; clip-path: inset(-20px -20px -30px 50%); filter: drop-shadow(0 9px 12px rgba(120,50,70,0.38))">
 <svg width="170" height="170" viewBox="0 0 170 170" aria-hidden="true" style="position: absolute; left: 0; top: 0">
 <defs>
@@ -617,46 +616,21 @@ Get Directions
 <span style="position: absolute; left: 28px; top: 26px; width: 114px; height: 114px; border-radius: 50%; overflow: hidden; display: flex; align-items: center; justify-content: center; font-family: 'Imperial Script', cursive; color: #7A3448; text-shadow: 0 1.2px 0 rgba(255,228,236,0.7), 0 -1px 1px rgba(90,30,50,0.55)"><span style="font-size: 72px; line-height: 1; margin-top: -14px">O</span><span style="font-size: 72px; line-height: 1; margin-left: -18px; margin-top: 20px">N</span></span>
 </div>
 </div>
-<button type="button" aria-label="Open the invitation" onclick="setOpen(true)" style="position: absolute; left: 115px; top: calc(50% - 86px); width: 170px; height: 170px; padding: 0; border: 0; border-radius: 50%; background: transparent; cursor: pointer; pointer-events: var(--sealPointer)"></button>
-<p style="position: absolute; left: 0; right: 0; top: calc(50% + 102px); margin: 0; text-align: center; font-family: 'Great Vibes', cursive; font-size: 28px; color: #8A5566; transition: opacity 0.5s ease; opacity: var(--sealOpacity); pointer-events: none">Tap the Seal to Open</p>
-
-</div>
+<button type="button" aria-label="Open the invitation" id="openBtn" style="position: absolute; left: calc(50% - 85px); top: calc(50% - 86px); width: 170px; height: 170px; padding: 0; border: 0; border-radius: 50%; background: transparent; cursor: pointer; pointer-events: auto"></button>
+<p style="position: absolute; left: 0; right: 0; top: calc(50% + 102px); margin: 0; text-align: center; font-family: 'Great Vibes', cursive; font-size: 28px; color: #8A5566; transition: opacity 0.5s ease; opacity: 1; pointer-events: none" class="seal" id="tapHint">Tap the Seal to Open</p>
 
 </div>
 <script>
-var stage=document.getElementById('stage');
-var opened=false;
-function fit(){
-  var w=window.innerWidth,h=window.innerHeight;
-  var s=Math.min(w/390,1.4);
-  if(h/s<640) s=h/640;
-  stage.style.transform='translateX(-50%) scale('+s+')';
-  stage.style.setProperty('--h',(h/s)+'px');
-}
-function setOpen(o){
-  opened=o;var st=stage.style;
-  st.setProperty('--leftT',o?'translateX(-130%)':'translateX(0)');
-  st.setProperty('--rightT',o?'translateX(130%)':'translateX(0)');
-  st.setProperty('--sealLT',o?'translateX(-340px)':'translateX(0)');
-  st.setProperty('--sealRT',o?'translateX(340px)':'translateX(0)');
-  st.setProperty('--doorOpacity',o?0:1);
-  st.setProperty('--doorVis',o?'hidden':'visible');
-  st.setProperty('--doorTrans',o?'transform 1.6s cubic-bezier(.7,0,.2,1), opacity 0.4s ease 1.3s, visibility 0s linear 1.7s':'transform 1.6s cubic-bezier(.7,0,.2,1), opacity 0s, visibility 0s');
-  st.setProperty('--sealOpacity',o?0:1);
-  st.setProperty('--sealPointer',o?'none':'auto');
-}
-function tick(){
-  var t=Date.parse('2027-01-03T17:00:00+02:00');
-  var s=Math.max(0,Math.floor((t-Date.now())/1000));
-  var d=Math.floor(s/86400);s-=d*86400;var h=Math.floor(s/3600);s-=h*3600;var m=Math.floor(s/60);s-=m*60;
-  function p(n){return String(n).padStart(2,'0')}
-  document.getElementById('cd-d').textContent=d;
-  document.getElementById('cd-h').textContent=p(h);
-  document.getElementById('cd-m').textContent=p(m);
-  document.getElementById('cd-s').textContent=p(s);
-}
-window.addEventListener('resize',fit);
-fit();setOpen(false);tick();setInterval(tick,1000);
+(function(){
+var stage=document.getElementById('stage'),sc=document.getElementById('scroller');
+document.getElementById('openBtn').addEventListener('click',function(){sc.scrollTop=0;stage.classList.add('opened');});
+document.getElementById('closeBtn').addEventListener('click',function(){sc.scrollTo({top:0,behavior:'smooth'});stage.classList.remove('opened');});
+var t=Date.parse('2027-01-03T17:00:00+02:00'),el=[0,1,2,3].map(function(i){return document.getElementById('cd'+i)});
+function pad(n){return String(n).padStart(2,'0')}
+function tick(){var s=Math.max(0,Math.floor((t-Date.now())/1000));var d=Math.floor(s/86400);s-=d*86400;var h=Math.floor(s/3600);s-=h*3600;var m=Math.floor(s/60);s-=m*60;
+var v=[String(d),pad(h),pad(m),pad(s)];for(var i=0;i<4;i++){if(el[i].textContent!==v[i])el[i].textContent=v[i];}}
+tick();setInterval(tick,1000);
+})();
 </script>
 </body>
 </html>
